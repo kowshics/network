@@ -1,0 +1,19 @@
+# Simple Audio/Video Streaming System Requirements
+
+# Core dependencies
+opencv-python>=4.8.0.0
+numpy>=1.24.0
+
+# Optional: For better video codec support
+opencv-contrib-python>=4.8.0.0
+
+# Optional: For audio processing (if needed)
+# pyaudio>=0.2.11
+# librosa>=0.10.0
+
+# Optional: For network monitoring
+# psutil>=5.9.0
+
+# Development dependencies (optional)
+# pytest>=7.0.0
+# pytest-cov>=4.0.0
